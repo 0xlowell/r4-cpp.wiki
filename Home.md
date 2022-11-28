@@ -10,6 +10,8 @@
 ### ./megaphone
 
 The program will change input in lowercase on uppercase like:
+
+### Notions resume: Megaphone
 ```
 $>./megaphone "shhhhh... I think the students are asleep..."
 SHHHHH... I THINK THE STUDENTS ARE ASLEEP... 
@@ -252,7 +254,7 @@ else if (line.compare("EXIT") == 0)
 ```
 
 
-### Resume notions on PhoneBook project
+### Notions resume: PhoneBook
 ---
 
 |fonctions|.include |notions|
