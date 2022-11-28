@@ -6,7 +6,6 @@
 | [ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)| [Wikimegaphone](https://github.com/Elwoll/r4-cpp/wiki/CPP-Notions#module00---ex00---megaphone) |
 
 ## m00->ex00 - Megaphone
----
 ### ./megaphone
 
 The program will change input in lowercase on uppercase like:
@@ -29,7 +28,6 @@ SHHHHH... I THINK THE STUDENTS ARE ASLEEP...
 
 
 ### My Awesome PhoneBook
----
 ```
 "Write a program that behaves like a crappy awesome phonebook software !"`
 
@@ -46,9 +44,6 @@ On program start-up, the phonebook is empty and the user is prompted to enter on
 of three commands. The program only accepts ADD, SEARCH and EXIT.
 
 ```
-
-
-
 
 ### ADD: save a new contact
 ---
