@@ -1,4 +1,14 @@
-# Welcome !
+# Welcome to [Object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming)!
+
+General rules:
+* Compile your code with `c++` `-Wall -Wextra -Werror` `-std=c++98` `-pedantic` </br>
+
+* Write class names in UpperCamelCase format (CPP is case sensitive)
+* ⛔️ `using namespace <ns_name>`
+* ⛔️ `friend`
+* ⛔️ `*printf()`, `*alloc()`, `free()`
+
+
 ## Table content
 
 | Links to project |     Notions    | Wiki Page|
