@@ -1,15 +1,4 @@
-# Welcome to the r4-cpp wiki!
-
-
-| CPP exercices |     Notions    | CPP modules |
-|----------|----------|----------|
-| [ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)| [module00](https://github.com/Elwoll/r4-cpp/tree/main/module_00) |
-
-
-***
-
-
-ex00 - megaphone - Notions: 
+# module00 - ex00 - megaphone
 ---
 
 |fonctions|include|notions|examples|
