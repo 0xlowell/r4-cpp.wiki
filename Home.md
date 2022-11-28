@@ -207,7 +207,7 @@ std::cout << std::endl << "First name:";
 
 ---
 
-### SEARCH
+### SEARCH: display a specific contact
 ---
 ```
 SEARCH: display a specific contact
@@ -240,7 +240,7 @@ void	search(PhoneBook *pb)
 		std::cerr << line << " is an invalid index." << std::endl;
 }
 ```
-### EXIT
+### EXIT: bye bye
 ---
 ```
 ◦ The program quits and the contacts are lost forever!
