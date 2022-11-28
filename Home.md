@@ -7,6 +7,13 @@
 
 ## module00 - ex00 - Megaphone
 ---
+### ./megaphone
+
+The program will change input in lowercase on uppercase like:
+```
+$>./megaphone "shhhhh... I think the students are asleep..."
+SHHHHH... I THINK THE STUDENTS ARE ASLEEP... 
+```
 
 |fonctions|include|notions|examples|
 |:--|:--|:--|:--|
