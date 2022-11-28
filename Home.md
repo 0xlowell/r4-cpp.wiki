@@ -19,7 +19,7 @@
 ## module00 - ex01 - PhoneBook
 
 
-My Awesome PhoneBook
+### My Awesome PhoneBook
 ---
 ```
 "Write a program that behaves like a crappy awesome phonebook software !"`
@@ -41,7 +41,7 @@ of three commands. The program only accepts ADD, SEARCH and EXIT.
 
 
 
-ADD: save a new contact
+### ADD: save a new contact
 ---
 ```
 * If the user enters this command, they are prompted to input the information
@@ -200,7 +200,7 @@ std::cout << std::endl << "First name:";
 
 ---
 
-SEARCH
+### SEARCH
 ---
 ```
 SEARCH: display a specific contact
@@ -233,7 +233,7 @@ void	search(PhoneBook *pb)
 		std::cerr << line << " is an invalid index." << std::endl;
 }
 ```
-EXIT
+### EXIT
 ---
 ```
 ◦ The program quits and the contacts are lost forever!
