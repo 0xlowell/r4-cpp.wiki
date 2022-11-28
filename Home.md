@@ -252,7 +252,7 @@ else if (line.compare("EXIT") == 0)
 ```
 
 
-### Resume notions: 
+### Resume notions on PhoneBook project
 ---
 
 |fonctions|.include |notions|
