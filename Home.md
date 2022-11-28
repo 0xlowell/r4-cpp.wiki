@@ -252,7 +252,7 @@ else if (line.compare("EXIT") == 0)
 ```
 
 
-Notions: 
+### Resume notions: 
 ---
 
 |fonctions|.include |notions|
@@ -261,4 +261,8 @@ Notions:
 |`std::getline(istream& is, string& str);`| `<string>`| Extracts characters from is and stores them into str |
 |`std::cerr`|`<iostream>`|The standard error stream is a destination of characters determined by the environment. |
 |`std::string::length`| `string`|Returns the length of the string, in terms of bytes.|
+
+
+***
+
 
