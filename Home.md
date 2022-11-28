@@ -5,7 +5,7 @@
 |:--|:--|:--|
 | [ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)| [Wikimegaphone](https://github.com/Elwoll/r4-cpp/wiki/CPP-Notions#module00---ex00---megaphone) |
 
-## module00 - ex00 - Megaphone
+## m00->ex00 - Megaphone
 ---
 ### ./megaphone
 
@@ -23,7 +23,7 @@ SHHHHH... I THINK THE STUDENTS ARE ASLEEP...
 |`std::string.lenght` | `<string>` | _Returns the length of the string, in terms of bytes._</br>|`std::string.lenght` | `str.length()`
 |`std::toupper(c)`| `<string>` | _Converts parameter c to its uppercase equivalent if c is a lowercase letter and has an uppercase equivalent._ </br> | `std::toupper(c)` | `std::toupper(c)`
 
-## module00 - ex01 - PhoneBook
+## m00->ex01 - PhoneBook
 
 
 ### My Awesome PhoneBook
