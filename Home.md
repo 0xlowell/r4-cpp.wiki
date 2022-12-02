@@ -13,7 +13,8 @@ General rules:
 
 | Links to project |     Notions    | 
 |:--|:--|
-| [ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc) |
+| [m00-ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | *First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)* |
+| [m00-ex01 - PhoneBook](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex01) | *Starting on the Class: abstraction and encapsulation* | 
 
 ## m00->ex00 - Megaphone
 ### ./megaphone
