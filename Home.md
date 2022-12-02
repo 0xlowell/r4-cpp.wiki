@@ -11,7 +11,7 @@ General rules:
 
 ## Table content
 
-| Links to project |     Notions    | Wiki Page|
+| Links to project |     Notions    | 
 |:--|:--|
 | [ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc) |
 
