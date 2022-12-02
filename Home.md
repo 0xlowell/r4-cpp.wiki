@@ -6,8 +6,23 @@
 * Write class names in UpperCamelCase format (CPP is case sensitive) </br>
 
 ## Terms: 
-.cpp = source files;
-.hpp = header files;
+Files:
+```
+.cpp // Source File
+``` 
+```
+.hpp  // Header files
+``` 
+
+In files:
+
+```
+class Rectangle // class= Keyword for class + Rectangle= user-defined name
+```
+ A class in C++ is the building block that leads to Object-Oriented programming. It is a user-defined data type, which holds its own data members and member functions, which can be accessed and used by creating an instance of that class. A C++ class is like a blueprint for an object. [Details](https://www.geeksforgeeks.org/c-classes-and-objects/#:~:text=An%20Object%20is%20an%20instance,is%20created)%20memory%20is%20allocated.&text=A%20class%20is%20defined%20in,by%20the%20name%20of%20class.)
+```
+rectangle.surface()
+```
 
 
 
