@@ -1,17 +1,26 @@
 # Welcome to [Object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming)!
 
-General rules:
-* Compile your code with `c++` `-Wall -Wextra -Werror` `-std=c++98` `-pedantic` </br>
+## General rules:
 
-* Write class names in UpperCamelCase format (CPP is case sensitive)
-* ⛔️ `using namespace <ns_name>`
-* ⛔️ `friend`
-* ⛔️ `*printf()`, `*alloc()`, `free()`
+* Compile your code with `c++` `-Wall -Wextra -Werror` `-std=c++98` </br>
+* Write class names in UpperCamelCase format (CPP is case sensitive) </br>
+
+## Terms: 
+.cpp = source files;
+.hpp = header files;
+
 
 
 ## Table content
 
-| Links to project |     Notions    | 
+* Links to Project
+* Terms
+* Ressources
+
+Links to project 
+---
+
+| Module-Exercice|     Notions    | 
 |:--|:--|
 | [m00-ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | *First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)* |
 | [m00-ex01 - PhoneBook](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex01) | *Starting on the Class: abstraction and encapsulation* | 
