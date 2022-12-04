@@ -1,13 +1,5 @@
-# Welcome to [Object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming)!
 
-## General rules:
-
-* Compile your code with `c++` `-Wall -Wextra -Werror` `-std=c++98` </br>
-* Write class names in UpperCamelCase format (CPP is case sensitive) </br>
-
-## Terms: 
-
-### Syntax of Files:
+# Syntax of Files:
 ```
 .cpp // Source File
 ``` 
@@ -16,7 +8,7 @@
 ``` 
 </br>
 
-### CPP Classes and Objects:
+# CPP Classes and Objects:
 
 ```
 class ObjectName 
@@ -44,7 +36,7 @@ int main() {
 };
 ```
 
-#### Accessing Data Members: 
+## Accessing Data Members: 
 
 `public` data members, like variables or fonctions, can be accessed using the dot `.`
 
@@ -71,7 +63,7 @@ int main()
 	return 0;
 }
 ```
-#### Member Functions in Classes
+## Member Functions in Classes
 
 There are 2 ways to define a member function:
 
