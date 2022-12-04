@@ -123,9 +123,3 @@ int main() {
 }
 ```
 
-
-## Table content
-
-* Links to Project
-* Terms
-* Ressources
