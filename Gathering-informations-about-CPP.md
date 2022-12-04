@@ -8,7 +8,7 @@
 ``` 
 </br>
 
-# CPP Classes and Objects:
+# CPP Class: member data, member fonction, constructor, destructor
 
 ```
 class ObjectName 
@@ -178,3 +178,9 @@ class-name (class-name &){}
 
 Destructor is another special member function that is called by the compiler when the scope of the object ends. 
 
+
+|  Link to ressources from web|
+|:-|
+| [Constructor](https://www.geeksforgeeks.org/constructors-c/) |
+| [Destructor](https://www.geeksforgeeks.org/destructors-c/) |
+| [private, public, protected: Access Modifiers](https://www.geeksforgeeks.org/access-modifiers-in-c/) |
