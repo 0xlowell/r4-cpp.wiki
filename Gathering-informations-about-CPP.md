@@ -178,6 +178,7 @@ class-name (class-name &){}
 
 Destructor is another special member function that is called by the compiler when the scope of the object ends. 
 
+---
 
 |  Link to ressources from web|
 |:-|
