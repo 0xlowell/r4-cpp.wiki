@@ -1,9 +1,11 @@
 # Links to project 
 
-| Module-Exercice|     Notions    | 
-|:--|:--|
-| [m00-ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | *First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)* |
-| [m00-ex01 - PhoneBook](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex01) | *Starting on the Class: abstraction and encapsulation* | 
+| **Module 00** | Notions | Status |
+|:--|:--|:--:|
+| [m00-ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | *Write a program to change lowercase into uppercase*  | ✅ |
+| [m00-ex01 - PhoneBook](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex01) | *Class, constructors and destructors, private and public variables, input from terminal.* | ✅ |
+
+[![lzima's 42 CPP Module 00 Score](https://badge42.vercel.app/api/v2/cl1nk4f8f004009lb75fyii0c/project/2774883)](https://github.com/JaeSeoKim/badge42)
 
 # Table of contents:
 
