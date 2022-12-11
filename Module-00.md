@@ -1,12 +1,17 @@
-
-Links to project 
----
+# Links to project 
 
 | Module-Exercice|     Notions    | 
 |:--|:--|
 | [m00-ex00 - megaphone](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex00) | *First introduction to basics notions of cpp (iostream lib, namespace, cout and cin, etc)* |
 | [m00-ex01 - PhoneBook](https://github.com/Elwoll/r4-cpp/tree/main/module_00/ex01) | *Starting on the Class: abstraction and encapsulation* | 
 
+# Table of contents:
+
+* Take me to [m00-ex00 | Megaphone](#m00-ex00)
+* Take me to [m00-ex01 | PhoneBook](#m00-ex01)
+
+
+<a name="m00-ex00"> </a>
 ## m00->ex00 - Megaphone
 ### ./megaphone
 
@@ -26,6 +31,9 @@ SHHHHH... I THINK THE STUDENTS ARE ASLEEP...
 |`std::string.lenght` | `<string>` | _Returns the length of the string, in terms of bytes._</br>|`std::string.lenght` | `str.length()`
 |`std::toupper(c)`| `<string>` | _Converts parameter c to its uppercase equivalent if c is a lowercase letter and has an uppercase equivalent._ </br> | `std::toupper(c)` | `std::toupper(c)`
 
+
+
+<a name="m00-ex01"> </a>
 ## m00->ex01 - PhoneBook
 
 
@@ -260,9 +268,4 @@ else if (line.compare("EXIT") == 0)
 |`std::getline(istream& is, string& str);`| `<string>`| Extracts characters from is and stores them into str |
 |`std::cerr`|`<iostream>`|The standard error stream is a destination of characters determined by the environment. |
 |`std::string::length`| `string`|Returns the length of the string, in terms of bytes.|
-
-
-***
-
-
 
