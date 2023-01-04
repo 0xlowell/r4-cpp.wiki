@@ -1,19 +1,62 @@
+ 
+# Guidelines 
 
-# Syntax of Files:
-```
-.cpp // Source File
-``` 
-```
-.hpp  // Header files
-``` 
+## File's syntax:
+`.cpp // Source File` 
+</br>
+`.hpp  // Header files` 
 </br>
 
-# CPP Class: member data, member fonction, constructor, destructor
+# Keywords
+
+## `virtual`
+
+In object-oriented programming, a class is a blueprint for creating objects. It defines the data and behavior that objects of that class will have. A class can also be derived from another class, in which case it is called a derived class or a subclass. The class from which the derived class is derived is called the base class or the superclass.
+
+A virtual function is a member function of a class that can be redefined in derived classes. The virtual keyword is used to indicate that a function is virtual. When a virtual function is called through a reference or a pointer to an object of a derived class, the function implementation called is the one defined in the derived class, rather than the one defined in the base class.
+
+<details>	
+  <summary><b> ↪️ Example  </b></summary>
+  <br />
+
+Here's an example to illustrate this concept:
+
+```CPP
+class Animal {
+ public:
+  virtual void makeSound() {
+    cout << "Some generic animal sound" << endl;
+  }
+};
+
+class Dog : public Animal {
+ public:
+  void makeSound() {
+    cout << "Woof!" << endl;
+  }
+};
+
+int main() {
+  Animal animal;
+  animal.makeSound();  // Outputs "Some generic animal sound"
+
+  Animal* animal_ptr = new Dog;
+  animal_ptr->makeSound();  // Outputs "Woof!"
+  return 0;
+}
+```
+In this example, makeSound is defined in the base class Animal as a virtual function. It is then overridden in the derived class Dog. When we call makeSound on an object of type Animal, the version of the function defined in the Animal class is called. However, when we call makeSound on a pointer to a Dog object, the version of the function defined in the Dog class is called. This is because the function is virtual, and the implementation called is determined at runtime based on the type of the object for which the function is called.
+</details>
+
+## `Class`
+
+### member data, member fonction, constructor, destructor
 
 ```
 class ObjectName 
 ```
- A class in C++ is the building block that leads to Object-Oriented programming. It is a user-defined data type, which holds its own data members and member functions, which can be accessed and used by creating an instance of that class. A C++ class is like a blueprint for an object. 
+ A class in C++ is the building block that leads to Object-Oriented programming. It is a user-defined data type, which holds its own data members and member functions, which can be accessed and used by creating an instance of that class. A C++ class is like a blueprint for an object.
+ 
 ``` CPP
 class ClassName {
 // Access specifier = can be private, public, or protected
@@ -36,7 +79,9 @@ int main() {
 };
 ```
 
-## Accessing Data Members: 
+<details>	
+  <summary><b> 🔽 Accessing Data Members:   </b></summary>
+  <br />
 
 `public` data members, like variables or fonctions, can be accessed using the dot `.`
 
@@ -63,8 +108,11 @@ int main()
 	return 0;
 }
 ```
-## Member Functions in Classes
+</details>
 
+<details>	
+  <summary><b> 🔽 Member Functions in Classes?  </b></summary>
+  <br />
 There are 2 ways to define a member function:
 
 * Inside class definition
@@ -114,8 +162,11 @@ int main() {
 	return 0;
 }
 ```
+</details>
 
-## Constructors
+<details>	
+  <summary><b> 🔽 Constructors ?  </b></summary>
+  <br />
 
 Constructors are special class members which are called by the compiler every time an object of that class is instantiated. Constructors have the same name as the class and may be defined inside or outside the class definition. There are 3 types of constructors:
 
@@ -174,10 +225,15 @@ A Copy Constructor creates a new object, which is exact copy of the existing obj
 class-name (class-name &){}
 ```
 
-## Destructors
+</details>
+
+<details>	
+  <summary><b> 🔽 Destructors ?  </b></summary>
+  <br />
 
 Destructor is another special member function that is called by the compiler when the scope of the object ends. 
 
+</details>
 ---
 
 |  Link to ressources from web|
